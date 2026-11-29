@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+*.class
+*.jar
+*.log
+/build/
+/out/
+/target/
+.DS_Store
+Thumbs.db
